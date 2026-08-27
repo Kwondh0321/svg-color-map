@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "svg-color-map"
+version = "0.1.0"
+description = "SVG 파일의 리터럴 색상을 나열하거나 치환"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Kwondh0321"}]
+keywords = ["cli", "python", "svg"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.scripts]
+svg-color-map = "svg_color_map:main"
+
+[tool.setuptools]
+py-modules = ["svg_color_map"]
+
+[project.urls]
+Source = "https://github.com/Kwondh0321/svg-color-map"
+Issues = "https://github.com/Kwondh0321/svg-color-map/issues"
